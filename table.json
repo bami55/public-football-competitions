@@ -1436,181 +1436,181 @@
       {
         "rank": "1",
         "club": "FCポルト",
-        "matches": "11",
-        "wins": "11",
+        "matches": "12",
+        "wins": "12",
         "draws": "0",
         "losses": "0",
-        "goals_for_against": "27:5",
-        "points": "33"
+        "goals_for_against": "29:5",
+        "points": "36"
       },
       {
         "rank": "2",
         "club": "ベンフィカ",
-        "matches": "11",
-        "wins": "9",
+        "matches": "12",
+        "wins": "10",
         "draws": "1",
         "losses": "1",
-        "goals_for_against": "30:10",
-        "points": "28"
+        "goals_for_against": "34:10",
+        "points": "31"
       },
       {
         "rank": "3",
         "club": "スポルティングCP",
-        "matches": "11",
+        "matches": "12",
         "wins": "7",
         "draws": "3",
-        "losses": "1",
-        "goals_for_against": "24:11",
+        "losses": "2",
+        "goals_for_against": "24:13",
         "points": "24"
       },
       {
         "rank": "4",
         "club": "サンタ・クララ",
-        "matches": "11",
-        "wins": "6",
+        "matches": "12",
+        "wins": "7",
         "draws": "3",
         "losses": "2",
-        "goals_for_against": "16:8",
-        "points": "21"
+        "goals_for_against": "18:8",
+        "points": "24"
       },
       {
         "rank": "5",
-        "club": "アロウカ",
-        "matches": "11",
+        "club": "ジル・ヴィセンテ",
+        "matches": "12",
         "wins": "6",
-        "draws": "2",
+        "draws": "3",
         "losses": "3",
-        "goals_for_against": "13:8",
-        "points": "20"
+        "goals_for_against": "14:9",
+        "points": "21"
       },
       {
         "rank": "6",
-        "club": "アカデミコ・ヴィセウ",
-        "matches": "11",
+        "club": "アロウカ",
+        "matches": "12",
         "wins": "6",
-        "draws": "2",
+        "draws": "3",
         "losses": "3",
-        "goals_for_against": "15:13",
-        "points": "20"
+        "goals_for_against": "13:8",
+        "points": "21"
       },
       {
         "rank": "7",
-        "club": "ジル・ヴィセンテ",
-        "matches": "11",
-        "wins": "5",
-        "draws": "3",
-        "losses": "3",
-        "goals_for_against": "10:8",
-        "points": "18"
+        "club": "アカデミコ・ヴィセウ",
+        "matches": "12",
+        "wins": "6",
+        "draws": "2",
+        "losses": "4",
+        "goals_for_against": "16:15",
+        "points": "20"
       },
       {
         "rank": "8",
         "club": "SCブラガ",
-        "matches": "11",
+        "matches": "12",
         "wins": "5",
-        "draws": "2",
+        "draws": "3",
         "losses": "4",
-        "goals_for_against": "13:11",
-        "points": "17"
+        "goals_for_against": "14:12",
+        "points": "18"
       },
       {
         "rank": "9",
-        "club": "モレイレンセ",
-        "matches": "11",
+        "club": "アルヴェルカ",
+        "matches": "12",
         "wins": "4",
-        "draws": "2",
+        "draws": "3",
         "losses": "5",
-        "goals_for_against": "13:18",
-        "points": "14"
+        "goals_for_against": "16:16",
+        "points": "15"
       },
       {
         "rank": "10",
-        "club": "ファマリカン",
-        "matches": "11",
-        "wins": "3",
-        "draws": "4",
-        "losses": "4",
-        "goals_for_against": "15:14",
-        "points": "13"
+        "club": "モレイレンセ",
+        "matches": "12",
+        "wins": "4",
+        "draws": "2",
+        "losses": "6",
+        "goals_for_against": "13:20",
+        "points": "14"
       },
       {
         "rank": "11",
-        "club": "アルヴェルカ",
-        "matches": "11",
+        "club": "ファマリカン",
+        "matches": "12",
         "wins": "3",
-        "draws": "3",
+        "draws": "4",
         "losses": "5",
-        "goals_for_against": "14:15",
-        "points": "12"
+        "goals_for_against": "15:18",
+        "points": "13"
       },
       {
         "rank": "12",
-        "club": "CFエストレラ",
-        "matches": "11",
-        "wins": "2",
-        "draws": "4",
-        "losses": "5",
-        "goals_for_against": "17:22",
-        "points": "10"
+        "club": "ナシオナル",
+        "matches": "12",
+        "wins": "4",
+        "draws": "1",
+        "losses": "7",
+        "goals_for_against": "13:20",
+        "points": "13"
       },
       {
         "rank": "13",
-        "club": "ナシオナル",
-        "matches": "11",
-        "wins": "3",
-        "draws": "1",
-        "losses": "7",
-        "goals_for_against": "11:19",
-        "points": "10"
+        "club": "CFエストレラ",
+        "matches": "12",
+        "wins": "2",
+        "draws": "5",
+        "losses": "5",
+        "goals_for_against": "18:23",
+        "points": "11"
       },
       {
         "rank": "14",
         "club": "ヴィトーリアSC",
-        "matches": "11",
+        "matches": "12",
         "wins": "2",
-        "draws": "3",
+        "draws": "4",
         "losses": "6",
-        "goals_for_against": "11:12",
-        "points": "9"
+        "goals_for_against": "12:13",
+        "points": "10"
       },
       {
         "rank": "15",
-        "club": "マリティモ",
-        "matches": "10",
+        "club": "カーザ・ピア",
+        "matches": "12",
         "wins": "2",
-        "draws": "2",
-        "losses": "6",
-        "goals_for_against": "9:21",
-        "points": "8"
+        "draws": "3",
+        "losses": "7",
+        "goals_for_against": "7:21",
+        "points": "9"
       },
       {
         "rank": "16",
-        "club": "カーザ・ピア",
+        "club": "マリティモ",
         "matches": "11",
         "wins": "2",
         "draws": "2",
         "losses": "7",
-        "goals_for_against": "6:20",
+        "goals_for_against": "10:23",
         "points": "8"
       },
       {
         "rank": "17",
         "club": "リオ・アヴェ",
-        "matches": "11",
+        "matches": "12",
         "wins": "2",
-        "draws": "1",
+        "draws": "2",
         "losses": "8",
         "goals_for_against": "9:24",
-        "points": "7"
+        "points": "8"
       },
       {
         "rank": "18",
         "club": "エストリル・プライア",
-        "matches": "10",
+        "matches": "11",
         "wins": "0",
         "draws": "2",
-        "losses": "8",
-        "goals_for_against": "5:19",
+        "losses": "9",
+        "goals_for_against": "6:23",
         "points": "2"
       }
     ]
@@ -1772,7 +1772,7 @@
       },
       {
         "rank": "16",
-        "club": "ベールスホトVA",
+        "club": "ベールスホットVA'",
         "matches": "30",
         "wins": "3",
         "draws": "9",
